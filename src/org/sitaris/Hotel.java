@@ -46,4 +46,4 @@ public class Hotel {
         throw new BookingException("Нет доступных номеров в отеле " + name);
     }
 }
-//вносим изменения
+
